@@ -1,0 +1,4 @@
+river>=0.21
+matplotlib>=3.6
+pm4py>=2.7
+pandas>=1.5
